@@ -6,7 +6,7 @@ export default class App {
     //TODO
   }
 
-  addCard(col, title, color) {
+  addCard(cat, title, color) {
     //TODO
   }
 

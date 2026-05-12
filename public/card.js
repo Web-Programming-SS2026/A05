@@ -6,7 +6,7 @@ export default class Card {
     //TODO
   }
 
-  addToCol(colElem, mover) {
+  addToCat(catElem, mover) {
     //TODO
   }
 
